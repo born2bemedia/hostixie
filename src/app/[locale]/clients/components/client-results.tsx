@@ -31,7 +31,6 @@ export const ClientResults = () => {
               <Card label={t('cards.2')} title={t('values.2')} />
             </div>
             <div className="flex min-h-[248px] gap-5">
-              <Card label={t('cards.3')} title={t('values.3')} />
               <Card label={t('cards.4')} title={t('values.4')} />
               <ExploreCard />
             </div>
@@ -43,9 +42,8 @@ export const ClientResults = () => {
             </div>
             <div className="flex gap-2">
               <Card label={t('cards.2')} title={t('values.2')} responsive />
-              <Card label={t('cards.3')} title={t('values.3')} responsive />
+              <Card label={t('cards.4')} title={t('values.4')} responsive />
             </div>
-            <Card label={t('cards.4')} title={t('values.4')} />
             <ExploreCard />
           </section>
         </section>
