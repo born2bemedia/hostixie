@@ -94,7 +94,7 @@ export const WhoWeAre = () => {
 
 const GridCard = ({ label, value }: { label: string; value: string }) => (
   <div className="relative flex flex-col gap-[65px] rounded-xl border border-[#A4A189] p-6 max-md:gap-6">
-    <Text color="grey" size="xs" className="max-md:h-[36px]" uppercase>
+    <Text color="grey" size="xs" className="min-h-[2lh] pr-6 max-md:min-h-[36px]" uppercase>
       {label}
     </Text>
     <div className="flex items-center justify-between max-md:flex-col max-md:items-start max-md:gap-2">
