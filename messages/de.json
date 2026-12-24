@@ -29,6 +29,7 @@
     "cookiePolicy": "Cookie-Richtlinie",
     "refundPolicy": "Rückerstattungsrichtlinie",
     "allLegalRightsReserved": "Alle Rechte vorbehalten",
+    "brandNote": "Hostixie ist eine Marke der Hostixa SRL, eines in Rumänien eingetragenen Unternehmens.",
     "register": "Eingetragene Adresse:",
     "getInTouch": "Kontakt aufnehmen",
     "registerNumber": "Registernummer:"
@@ -155,34 +156,29 @@
     },
     "whoWeAre": {
       "title": "Who We Are",
-      "subtitle": "Strategy, Creativity and Communication Working Together",
-      "text": "Hostixie is an advertising and communications agency focused on helping businesses communicate their value clearly and effectively. Our expertise brings together advertising, media placement, marketing and business consulting, market research, PR, communications, and graphic design.",
+      "subtitle": "Das Team hinter Hostixie",
+      "text": "Hostixie vereint Spezialisten aus Werbung, Marktforschung, Mediaplanung, Public Relations und Design. Bevor wir die Agentur gegründet haben, haben wir mit Unternehmen aus den unterschiedlichsten Branchen zusammengearbeitet und ihnen geholfen, ihre Zielgruppen zu verstehen und zu vermitteln, was sie auszeichnet.",
+      "text2": "Wir haben Hostixie gegründet, um diese Erfahrung in einem Team zu bündeln. Heute arbeiten die Menschen, die Ihren Markt erforschen, Seite an Seite mit denen, die Ihre Botschaft formulieren, Ihre Kampagne gestalten und entscheiden, wo sie erscheint.",
       "keyStats": "Key Stats About Us:",
+      "statsSubtitle": "Die Erfahrung unseres Teams auf einen Blick",
+      "statsNote": "Diese Zahlen beziehen sich auf die beruflichen Laufbahnen unserer Teammitglieder, einschließlich Arbeiten, die vor der Gründung von Hostixie entstanden sind.",
       "exploreOurStory": "Explore Our Story",
       "steps": {
         "0": {
-          "label": "of the team’s combined experience",
-          "value": "10+ Years"
+          "label": "Branchenerfahrung pro Gründer",
+          "value": "10+ Jahre"
         },
         "1": {
-          "label": "advertising and communication projects delivered",
+          "label": "umgesetzte Projekte in Werbung, Marketing und Kommunikation",
           "value": "500+"
         },
         "2": {
-          "label": "clients and businesses supported",
+          "label": "betreute Kunden im Laufe der Karrieren unseres Teams",
           "value": "200+"
         },
         "3": {
-          "label": "campaign performance improvement",
-          "value": "+45%"
-        },
-        "4": {
-          "label": "brand and visual communication projects completed",
+          "label": "abgeschlossene Projekte in Branding und visueller Kommunikation",
           "value": "50+"
-        },
-        "5": {
-          "label": "customer satisfaction rate",
-          "value": "98%"
         }
       }
     },
@@ -190,17 +186,7 @@
       "title": "Insights & News",
       "subtitle": "Ideas, Research & Perspectives from Hostixie",
       "text": "Our News section explores advertising trends, audience behavior, media strategy, market research, public relations, brand communication, graphic design, and other developments that shape how businesses connect with people.",
-      "readMore": "Read More",
-      "news": {
-        "0": {
-          "title": "Why Audience Insight Should Come Before the Campaign Idea",
-          "text": "We explore how audience research can uncover motivations, preferences, and behaviors that shape stronger campaign decisions."
-        },
-        "1": {
-          "title": "Building Consistent Brand Communication Across Multiple Channels",
-          "text": "We look at why consistent messaging and visual communication matter across every customer touchpoint."
-        }
-      }
+      "readMore": "Read More"
     },
     "getInTouch": {
       "title": "Get in Touch",
@@ -999,8 +985,7 @@
             "25": "Dedicated project coordination"
           }
         }
-      },
-      "disclaimer": "Final scope and pricing are developed individually according to project scale, duration, markets, and required deliverables."
+      }
     },
     "needHelp": {
       "title": "Need Help Choosing a Marketing & Communications Package?",
@@ -1349,8 +1334,10 @@
     "ourStory": {
       "0": {
         "title": "Our Story",
-        "subtitle": "From Ideas to Meaningful Brand Communication",
-        "text": "Every business has something worth communicating. Hostixie was created around a simple idea: help brands express that value in a clearer, more relevant, and more engaging way. As audiences, media channels, and market expectations continue to evolve, so do we. Our approach combines strategic thinking, creativity, and research, allowing us to support businesses across industries and address diverse communication challenges."
+        "subtitle": "Wie wir zusammengefunden haben",
+        "text": "Unsere Arbeit in Werbung und Kommunikation begann, lange bevor wir Hostixie gegründet haben. Einige von uns haben ihre Karriere damit verbracht, Märkte und Zielgruppen zu erforschen. Andere haben Mediakampagnen geplant, Unternehmen zur Markenstrategie beraten oder komplexe Ideen in klare Botschaften und visuelle Identitäten übersetzt.",
+        "text2": "Wir haben Hostixie gegründet, weil wir wollten, dass diese Disziplinen vom ersten Kundengespräch an zusammenarbeiten. Eine Erkenntnis aus einem Zielgruppeninterview kann ein Kampagnenbriefing verändern. Eine Frage aus dem Design kann zeigen, dass eine Botschaft einfacher werden muss. Weil diese Gespräche in einem Team stattfinden, können wir schon früh bessere Entscheidungen treffen.",
+        "text3": "Heute greifen wir auf die Methoden zurück, die wir in unseren früheren Positionen entwickelt haben, und passen sie an den Markt, die Zielgruppe und die Ziele jedes Kunden an."
       },
       "1": {
         "title": "Our Mission & Vision",
@@ -1430,15 +1417,8 @@
     },
     "achievments": {
       "title": "Achievements & Milestones",
-      "subtitle": "Reflecting Our Growth and Progress",
-      "text": "Our progress is shaped by the campaigns, strategies, research projects, and creative work we deliver for businesses across different industries. Some of the milestones that reflect our journey include:",
-      "cards": {
-        "0": "500+ Advertising, Marketing & Communication Projects Delivered",
-        "1": "Over 50+ Brand & Visual Communication Projects Completed",
-        "2": "Businesses Supported Across Multiple Industries",
-        "3": "Experience Across Advertising, Research, PR, Media & Consulting",
-        "4": "Continuous Development of New Creative and Strategic Approaches"
-      }
+      "subtitle": "Die gemeinsame Erfahrung unseres Teams",
+      "text": "Im Laufe ihrer Karrieren, einschließlich der Zeit vor der Gründung von Hostixie, haben unsere Teammitglieder an mehr als 500 Projekten für über 200 Kunden mitgewirkt. Dazu gehören mehr als 50 Projekte in den Bereichen Branding und visuelle Kommunikation."
     },
     "whyChooseUs": {
       "title": "Why Choose Us?",
@@ -1752,9 +1732,14 @@
       }
     },
     "clientReviews": {
+      "title": "Ausgewählte Arbeiten unseres Teams",
+      "text": "Dieses Portfolio vereint Projekte, die Hostixie umgesetzt hat, und ausgewählte Arbeiten, die unsere Teammitglieder in früheren Positionen realisiert haben. Bei jedem Beispiel ist angegeben, wer die Arbeit ausgeführt hat und welchen Beitrag er dazu geleistet hat.",
       "client": "Client:",
       "project": "Project:",
       "services": "Services:",
+      "projectType": "Projekttyp:",
+      "role": "Rolle des Teammitglieds:",
+      "contribution": "Beitrag:",
       "outcomes": "Outcome:",
       "review": "Review:",
       "cards": {
@@ -1764,6 +1749,7 @@
           "client": "Emerging Consumer Products Company",
           "project": "New Product Advertising Campaign",
           "services": "Advertising Strategy, Creative Development, Media Planning",
+          "projectType": "Hostixie-Projekt",
           "outcomes": {
             "0": "Defined target audience and campaign positioning",
             "1": "Developed a unified advertising concept",
@@ -1780,6 +1766,9 @@
           "client": "Growing Retail Business",
           "project": "Market & Audience Research",
           "services": "Market Research, Competitor Analysis, Marketing Consulting",
+          "projectType": "Frühere Arbeit eines Teammitglieds",
+          "role": "Marktforschungsanalyst",
+          "contribution": "Führte die Wettbewerbsanalyse durch, identifizierte die wichtigsten Kundensegmente und wirkte an den Empfehlungen zur Markterweiterung mit.",
           "outcomes": {
             "0": "Reviewed the competitive landscape",
             "1": "Defined priority customer segments",
@@ -1794,6 +1783,7 @@
           "client": "Professional Services Firm",
           "project": "Brand Communication Strategy",
           "services": "Positioning, Messaging Framework, Corporate Communications",
+          "projectType": "Hostixie-Projekt",
           "outcomes": {
             "0": "Refined the company's market positioning",
             "1": "Developed a clearer value proposition",
@@ -1808,6 +1798,9 @@
           "client": "Business Services Company",
           "project": "PR & External Communications",
           "services": "PR Strategy, Press Materials, Thought Leadership, Communication Planning",
+          "projectType": "Frühere Arbeit eines Teammitglieds",
+          "role": "PR- und Kommunikationsspezialist",
+          "contribution": "Entwickelte zentrale Kommunikationsbotschaften, erstellte Pressematerialien und wirkte an der PR-Planung sowie an der Entwicklung von Thought-Leadership-Inhalten mit.",
           "outcomes": {
             "0": "Developed a structured PR plan",
             "1": "Defined priority topics and key messages",
@@ -1822,6 +1815,9 @@
           "client": "Manufacturing Company",
           "project": "Corporate Visual Communication Update",
           "services": "Graphic Design, Presentation Design, Marketing Collateral",
+          "projectType": "Frühere Arbeit eines Teammitglieds",
+          "role": "Grafikdesigner",
+          "contribution": "Gestaltete Unternehmenspräsentationen und Marketingmaterialien neu, erstellte wiederverwendbare Vorlagen und vereinfachte die visuelle Darstellung technischer Informationen.",
           "outcomes": {
             "0": "Refreshed corporate presentation materials",
             "1": "Developed reusable communication templates",
@@ -1836,6 +1832,7 @@
           "client": "Independent Hospitality Group",
           "project": "Seasonal Brand Awareness Campaign",
           "services": "Campaign Strategy, Creative Advertising, Media Planning",
+          "projectType": "Hostixie-Projekt",
           "outcomes": {
             "0": "Developed a seasonal communication concept",
             "1": "Defined priority audience groups",
@@ -1850,6 +1847,9 @@
           "client": "Financial Services Provider",
           "project": "Brand Perception Research",
           "services": "Research Planning, Audience Survey, Findings Analysis",
+          "projectType": "Frühere Arbeit eines Teammitglieds",
+          "role": "Consumer-Insights-Analyst",
+          "contribution": "Wirkte an der Konzeption der Umfrage mit, analysierte die Kundenantworten und zeigte Abweichungen zwischen der angestrebten Markenpositionierung und der tatsächlichen Wahrnehmung durch die Kunden auf.",
           "outcomes": {
             "0": "Defined research questions and audience groups",
             "1": "Developed the survey structure",
@@ -1864,6 +1864,7 @@
           "client": "Technology Company",
           "project": "Communication Strategy for Market Entry",
           "services": "Market Research, Positioning, Messaging, Communication Planning",
+          "projectType": "Hostixie-Projekt",
           "outcomes": {
             "0": "Researched the new market and relevant competitors",
             "1": "Reviewed target audience expectations",

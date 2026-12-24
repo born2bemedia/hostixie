@@ -16,7 +16,7 @@ export const OurStory = () => {
         <Card
           title={t('0.title')}
           subtitle={t('0.subtitle')}
-          text={t('0.text')}
+          text={[t('0.text'), t('0.text2'), t('0.text3')]}
         />
         <Card
           title={t('1.title')}
@@ -42,7 +42,7 @@ const Card = ({
 }: {
   title: string;
   subtitle: ReactNode;
-  text?: string;
+  text?: string[];
   highlight?: boolean;
 }) => (
   <article
@@ -81,10 +81,20 @@ const Card = ({
         >
           {subtitle}
         </Title>
-        {text ? (
-          <Text size="xl" color="black" weight={500} className="opacity-50">
-            {text}
-          </Text>
+        {text?.length ? (
+          <div className="flex flex-col gap-4">
+            {text.map(paragraph => (
+              <Text
+                key={paragraph}
+                size="xl"
+                color="black"
+                weight={500}
+                className="opacity-50"
+              >
+                {paragraph}
+              </Text>
+            ))}
+          </div>
         ) : null}
       </div>
     </div>

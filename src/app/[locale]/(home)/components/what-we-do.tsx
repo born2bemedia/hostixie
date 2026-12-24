@@ -119,8 +119,8 @@ export const WhatWeDo = () => {
           <div className="flex w-1/2 flex-col gap-5 border-r border-[#A4A189] py-5 pr-2 pl-5 max-md:w-full max-md:border-r-0 max-md:border-b">
             <Image
               className="h-[429px] w-full object-cover"
-              src="/images/home/web-hosting.jpg"
-              alt="advertising-services"
+              src="/images/home/advertising-services.jpg"
+              alt="People walking past a large blank billboard in a concrete hall"
               width={632}
               height={429}
               unoptimized

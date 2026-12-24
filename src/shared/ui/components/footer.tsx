@@ -119,12 +119,20 @@ export const Footer = () => {
               </NavLink>
             </div>
           </nav>
-          <Text size="xs" color="sand">
-            © {new Date().getFullYear()} Hostixa SRL.{" "}
-            {t("allLegalRightsReserved", {
-              fallback: "All Legal Rights Reserved",
-            })}
-          </Text>
+          <div className="flex flex-col items-end gap-1 max-md:items-start">
+            <Text size="xs" color="sand">
+              © {new Date().getFullYear()} Hostixa SRL.{" "}
+              {t("allLegalRightsReserved", {
+                fallback: "All Legal Rights Reserved",
+              })}
+            </Text>
+            <Text size="xs" color="sand">
+              {t("brandNote", {
+                fallback:
+                  "Hostixie is a brand of Hostixa SRL, a company registered in Romania.",
+              })}
+            </Text>
+          </div>
         </section>
       </section>
       <section className="relative">

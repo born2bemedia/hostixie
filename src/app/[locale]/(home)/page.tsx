@@ -37,8 +37,8 @@ export default function Home() {
       <section className="relative mt-[180px] mb-[72px] h-[1200px] max-md:h-[800px]">
         <Image
           className="object-cover"
-          src="/images/home/server.jpg"
-          alt="server"
+          src="/images/home/marketing-strategy.jpg"
+          alt=""
           fill
           unoptimized
         />
@@ -56,8 +56,8 @@ export default function Home() {
       <section className="relative mt-[175px] h-[1200px] max-md:h-[800px]">
         <Image
           className="object-cover"
-          src="/images/home/networks.jpg"
-          alt="networks"
+          src="/images/home/business-communications.jpg"
+          alt=""
           fill
           unoptimized
         />

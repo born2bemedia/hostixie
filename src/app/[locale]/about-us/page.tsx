@@ -56,6 +56,7 @@ export default async function CompanyOverview() {
       <WhatWeDo />
       <TextValue
         title={to('ourTeam.title')}
+        titleClassName="invisible max-lg:hidden"
         subtitle={to('ourTeam.subtitle')}
         text={to('ourTeam.text')}
         bullets={[

@@ -6,7 +6,6 @@ import type { WebDevPackage } from '@/features/web-development/model/types';
 import { WebDevelopmentCard } from '@/features/web-development/ui/web-development-card';
 
 import { Heading } from '@/shared/ui/components/heading';
-import { Text } from '@/shared/ui/kit/text';
 
 const PACKAGE_IMAGES = [
   '/images/web-dev/pack-1.png',
@@ -65,9 +64,6 @@ export const WebPackages = () => {
             ))}
           </div>
         </section>
-        <Text size="base" color="black" className="opacity-70">
-          {t('disclaimer')}
-        </Text>
       </div>
     </section>
   );

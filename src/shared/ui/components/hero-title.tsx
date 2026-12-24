@@ -18,7 +18,7 @@ export const HeroTitle = ({
 }: {
   title: string;
   subtitle?: string;
-  text: string;
+  text: string | string[];
   color?: 'white' | 'black';
   additionalContent?: ReactNode;
   titleClassName?: string;
@@ -46,9 +46,16 @@ export const HeroTitle = ({
               {subtitle}
             </Title>
           )}
-          <Text size="xl" color={color === 'white' ? 'grey' : 'black'} className="max-md:text-base">
-            {text}
-          </Text>
+          {(Array.isArray(text) ? text : [text]).map(paragraph => (
+            <Text
+              key={paragraph}
+              size="xl"
+              color={color === 'white' ? 'grey' : 'black'}
+              className="max-md:text-base"
+            >
+              {paragraph}
+            </Text>
+          ))}
         </div>
         {additionalContent && additionalContent}
       </div>

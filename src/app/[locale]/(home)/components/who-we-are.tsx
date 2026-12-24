@@ -11,37 +11,27 @@ import { Title } from '@/shared/ui/kit/title';
 const getSteps = (t: ReturnType<typeof useTranslations>) => [
   {
     label: t('steps.0.label', {
-      fallback: 'of the team’s combined experience',
+      fallback: 'of industry experience per founder',
     }),
     value: t('steps.0.value', { fallback: '10+ Years' }),
   },
   {
     label: t('steps.1.label', {
-      fallback: 'advertising and communication projects delivered',
+      fallback: 'advertising, marketing and communications projects delivered',
     }),
     value: t('steps.1.value', { fallback: '500+' }),
   },
   {
     label: t('steps.2.label', {
-      fallback: 'clients and businesses supported',
+      fallback: 'clients supported across our team’s careers',
     }),
     value: t('steps.2.value', { fallback: '200+' }),
   },
   {
     label: t('steps.3.label', {
-      fallback: 'campaign performance improvement',
+      fallback: 'branding and visual communication projects completed',
     }),
-    value: t('steps.3.value', { fallback: '+45%' }),
-  },
-  {
-    label: t('steps.4.label', {
-      fallback: 'brand and visual communication projects completed',
-    }),
-    value: t('steps.4.value', { fallback: '50+' }),
-  },
-  {
-    label: t('steps.5.label', { fallback: 'customer satisfaction rate' }),
-    value: t('steps.5.value', { fallback: '98%' }),
+    value: t('steps.3.value', { fallback: '50+' }),
   },
 ];
 
@@ -55,19 +45,38 @@ export const WhoWeAre = () => {
       <HeroTitle
         title={t('title', { fallback: 'Who We Are' })}
         subtitle={t('subtitle', {
-          fallback: 'Strategy, Creativity and Communication Working Together',
+          fallback: 'The Team Behind Hostixie',
         })}
-        text={t('text', {
-          fallback:
-            'Hostixie is an advertising and communications agency focused on helping businesses communicate their value clearly and effectively. Our expertise brings together advertising, media placement, marketing and business consulting, market research, PR, communications, and graphic design.',
-        })}
+        text={[
+          t('text', {
+            fallback:
+              'Hostixie brings together specialists in advertising, market research, media planning, public relations and design. Before founding the agency, we worked with businesses across a range of industries, helping them understand their audiences and communicate what sets them apart.',
+          }),
+          t('text2', {
+            fallback:
+              'We created Hostixie to bring that experience into one team. Today, the people who research your market work alongside those who shape your message, design your campaign and choose where it will appear.',
+          }),
+        ]}
       />
       <section className="flex flex-col gap-10 border-t border-t-[#A4A189] pt-[48px]">
         <Title as="h3" size="5xl">
           {t('keyStats', { fallback: 'Key Stats About Us:' })}
         </Title>
         <section className="flex flex-col gap-8">
-          <div className="grid grid-cols-3 gap-8 max-lg:grid-cols-2">
+          <div className="flex flex-col gap-2.5">
+            <Title as="h4" size="3xl" className="max-md:text-xl">
+              {t('statsSubtitle', {
+                fallback: 'Our Team’s Experience at a Glance',
+              })}
+            </Title>
+            <Text size="xl" color="grey" className="max-md:text-base">
+              {t('statsNote', {
+                fallback:
+                  'These figures cover our team members’ professional careers, including work completed before Hostixie was founded.',
+              })}
+            </Text>
+          </div>
+          <div className="grid grid-cols-2 gap-8 max-md:grid-cols-1">
             {steps.map(step => (
               <GridCard key={step.label} {...step} />
             ))}

@@ -28,6 +28,9 @@ const getReviews = (t: ReturnType<typeof useTranslations>) => {
     client: string;
     project: string;
     services: string;
+    projectType: string;
+    role?: string;
+    contribution?: string;
     outcomes: string[];
     review: string;
     author: string;
@@ -41,6 +44,11 @@ const getReviews = (t: ReturnType<typeof useTranslations>) => {
       client: t(`cards.${i}.client`),
       project: t(`cards.${i}.project`),
       services: t(`cards.${i}.services`),
+      projectType: t(`cards.${i}.projectType`),
+      role: t.has(`cards.${i}.role`) ? t(`cards.${i}.role`) : undefined,
+      contribution: t.has(`cards.${i}.contribution`)
+        ? t(`cards.${i}.contribution`)
+        : undefined,
       outcomes: getOutcomes(t, i),
       review: t(`cards.${i}.review`),
       author: t(`cards.${i}.author`),
@@ -79,6 +87,18 @@ export const ClientReviews = () => {
   return (
     <section className="relative bg-[#FFF4E1] py-20 pb-[160px] max-md:py-20">
       <div className="container flex flex-col gap-10 max-md:gap-2">
+        <section className="flex flex-col gap-5 max-md:pb-8">
+          <Title
+            className="text-[45px] leading-[52.8px] tracking-[-0.48px] max-md:text-[24px] max-md:leading-[120%] max-md:tracking-[-0.48px]"
+            weight={500}
+            color="black"
+          >
+            {t('title')}
+          </Title>
+          <Text size="xl" color="black" weight={500} className="opacity-50">
+            {t('text')}
+          </Text>
+        </section>
         <div className="relative">
           <div className="overflow-hidden" ref={emblaRef}>
             <div className="flex items-stretch gap-10">
@@ -131,6 +151,9 @@ const Card = ({
   client,
   project,
   services,
+  projectType,
+  role,
+  contribution,
   outcomes,
   review,
   author,
@@ -140,6 +163,9 @@ const Card = ({
   client: string;
   project: string;
   services: string;
+  projectType: string;
+  role?: string;
+  contribution?: string;
   outcomes: string[];
   review: string;
   author: string;
@@ -168,6 +194,19 @@ const Card = ({
             <LabelValue label={t('project')} value={project} className="flex-1" />
             <LabelValue label={t('services')} value={services} className="flex-1" />
           </div>
+          <div className="flex gap-2.5 max-md:flex-col">
+            <LabelValue
+              label={t('projectType')}
+              value={projectType}
+              className="flex-1"
+            />
+            {role ? (
+              <LabelValue label={t('role')} value={role} className="flex-1" />
+            ) : null}
+          </div>
+          {contribution ? (
+            <LabelValue label={t('contribution')} value={contribution} />
+          ) : null}
         </section>
       </section>
       <section className="flex min-h-0 flex-1 flex-col gap-2.5">

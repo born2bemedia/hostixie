@@ -3,43 +3,29 @@
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 
+import { getLatest } from '@/features/news/model/previews';
+
 import { Link } from '@/i18n/navigation';
 
 import { HeroTitle } from '@/shared/ui/components/hero-title';
 import { Button } from '@/shared/ui/kit/button';
 import { Text } from '@/shared/ui/kit/text';
 
-const getNews = (t: ReturnType<typeof useTranslations>) => [
-  {
-    title: t('news.0.title', {
-      fallback:
-        'Why Audience Insight Should Come Before the Campaign Idea',
-    }),
-    text: t('news.0.text', {
-      fallback:
-        'We explore how audience research can uncover motivations, preferences, and behaviors that shape stronger campaign decisions.',
-    }),
-    href: '/news',
-    imgUrl: '/images/home/news-1.jpg',
-  },
-  {
-    title: t('news.1.title', {
-      fallback:
-        'Building Consistent Brand Communication Across Multiple Channels',
-    }),
-    text: t('news.1.text', {
-      fallback:
-        'We look at why consistent messaging and visual communication matter across every customer touchpoint.',
-    }),
-    href: '/news',
-    imgUrl: '/images/home/news-2.jpg',
-  },
-];
+// Home previews reuse the real /news cards so they always match the news page.
+const HOME_NEWS_COUNT = 2;
 
 export const InsightsAndNews = () => {
   const t = useTranslations('home.insightsAndNews');
+  const tNews = useTranslations('news');
 
-  const news = getNews(t);
+  const news = getLatest(tNews)
+    .slice(0, HOME_NEWS_COUNT)
+    .map(({ title, description, href, imgUrl }) => ({
+      title,
+      text: description,
+      href,
+      imgUrl,
+    }));
 
   return (
     <div className="bg-[#FFF4E1]">

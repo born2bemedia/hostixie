@@ -18,7 +18,7 @@ export const FeatureHero = ({
     <div className="relative h-[132px] w-full shrink-0 overflow-hidden bg-black max-md:h-[120px]">
       <Image
         className="absolute inset-0 h-full w-full object-cover"
-        src="/images/web-hosting/hero-t.svg"
+        src="/images/services/hero-t.svg"
         alt=""
         width={1440}
         height={132}
@@ -49,7 +49,7 @@ export const FeatureHero = ({
 
     <Image
       className="pointer-events-none absolute bottom-0 left-0 z-0 h-[132px] w-full object-cover max-md:h-[150px]"
-      src="/images/web-hosting/hero-b.svg"
+      src="/images/services/hero-b.svg"
       alt=""
       width={1440}
       height={100}
