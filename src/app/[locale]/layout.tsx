@@ -1,7 +1,9 @@
+import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
 import { GoogleAnalytics } from '@next/third-parties/google';
 
+import { SITE_URL } from '@/shared/config/site';
 import { cn } from '@/shared/lib/utils/cn';
 import { CookieConsent } from '@/shared/ui/components/cookie-consent';
 import { Footer } from '@/shared/ui/components/footer';
@@ -15,6 +17,12 @@ const inter = Inter({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
 });
+
+// './' resolves to the current pathname, so every page gets its own canonical.
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  alternates: { canonical: './' },
+};
 
 export default async function RootLayout({
   children,

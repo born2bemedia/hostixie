@@ -14,7 +14,7 @@ export const OurPhilosophy = () => {
       <Image
         className="absolute -top-60 left-0 z-0 max-lg:hidden"
         src="/images/our-philosophy/world.svg"
-        alt="world"
+        alt=""
         width={909}
         height={909}
         unoptimized

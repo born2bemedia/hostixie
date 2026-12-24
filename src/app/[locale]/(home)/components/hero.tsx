@@ -43,7 +43,7 @@ export const Hero = () => {
       <Image
         className="absolute z-0 h-full w-full object-cover"
         src="/images/home/hero.jpg"
-        alt="hero"
+        alt=""
         width={1440}
         height={800}
         unoptimized
@@ -51,7 +51,7 @@ export const Hero = () => {
       <Image
         className="absolute bottom-0 left-0 h-[134px] w-full object-cover"
         src="/images/home/bottom-line.svg"
-        alt="hero-bottom"
+        alt=""
         width={1440}
         height={134}
         unoptimized

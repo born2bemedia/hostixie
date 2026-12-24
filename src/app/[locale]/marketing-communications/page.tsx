@@ -44,14 +44,14 @@ export default async function WebDevelopment() {
         <Image
           className="object-cover"
           src="/images/web-dev/banner.jpg"
-          alt="data center"
+          alt=""
           fill
           unoptimized
         />
         <Image
           className="absolute bottom-0 left-0 h-[100px] w-full object-cover"
           src="/images/home/bottom-line-w.svg"
-          alt="footer-bottom-line"
+          alt=""
           width={1440}
           height={100}
           unoptimized

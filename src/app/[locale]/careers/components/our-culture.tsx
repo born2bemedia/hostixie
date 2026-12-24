@@ -42,7 +42,7 @@ export const OurCulture = () => {
       <Image
         className="absolute bottom-0 left-0 h-[134px] w-full object-cover"
         src="/images/careers/bbw.svg"
-        alt="bb"
+        alt=""
         width={1440}
         height={134}
         unoptimized

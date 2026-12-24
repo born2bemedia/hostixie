@@ -68,7 +68,7 @@ export const BurgerMenu = () => {
 const BurgerHeader = ({ setOpen }: { setOpen: (value: boolean) => void }) => (
   <section className="flex items-center justify-between">
     <NavLink href="/">
-      <Image src="/logo.webp" alt="logo" width={40} height={40} />
+      <Image src="/logo.webp" alt="Hostixie" width={40} height={40} />
     </NavLink>
     <Button variant="faded" onClick={() => setOpen(false)}>
       <CategoryIcon />

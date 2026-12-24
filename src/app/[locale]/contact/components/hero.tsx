@@ -52,7 +52,7 @@ export const Hero = () => {
       <Image
         className="absolute bottom-0 left-0 z-0 h-[132px] w-full object-cover"
         src="/images/contact/hero.png"
-        alt="hero"
+        alt=""
         width={1440}
         height={132}
         unoptimized

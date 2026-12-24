@@ -15,7 +15,7 @@ export const ThankYou = ({ onClose }: { onClose: () => void }) => {
       <Image
         className="absolute top-0 left-0 z-0 opacity-50"
         src="/images/thanks.svg"
-        alt="thanks"
+        alt=""
         width={643}
         height={643}
         unoptimized

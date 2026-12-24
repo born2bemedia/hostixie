@@ -83,7 +83,7 @@ export const Footer = () => {
             <Image
               className="rotate-90"
               src="/logo.webp"
-              alt="logo"
+              alt="Hostixie"
               width={290}
               height={290}
               unoptimized
@@ -139,7 +139,7 @@ export const Footer = () => {
         <Image
           className="absolute top-0 left-0 h-[100px] w-full object-cover"
           src="/footer-b.svg"
-          alt="footer-bottom-line"
+          alt=""
           width={1440}
           height={100}
           unoptimized
@@ -147,7 +147,7 @@ export const Footer = () => {
         <Image
           className="h-[400px] w-full object-cover"
           src="/footer.jpg"
-          alt="footer"
+          alt=""
           width={1920}
           height={1080}
           unoptimized

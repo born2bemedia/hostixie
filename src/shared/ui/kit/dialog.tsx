@@ -53,7 +53,7 @@ export const Dialog = () => {
               <Image
                 className="-mt-[1px] h-[60px] w-full object-cover"
                 src="/images/dialog-b.svg"
-                alt="hero-b"
+                alt=""
                 width={1000}
                 height={60}
                 unoptimized

@@ -43,7 +43,7 @@ export const GetInTouch = () => {
       <Image
         className="absolute -bottom-40 left-0 z-0 object-cover max-md:-top-40 max-md:-left-14"
         src="/images/careers/world.svg"
-        alt="world"
+        alt=""
         width={750}
         height={750}
         unoptimized

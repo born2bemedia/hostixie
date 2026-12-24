@@ -98,7 +98,7 @@ export const PageHero = ({
       <Image
         className="absolute bottom-0 left-0 h-[132px] w-full object-cover max-md:h-[150px]"
         src="/images/page-hero.svg"
-        alt="hero-b"
+        alt=""
         width={1440}
         height={100}
         unoptimized

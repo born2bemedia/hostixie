@@ -108,7 +108,7 @@ export const Experience = () => {
       <Image
         className="absolute bottom-0 left-0 h-[204px] w-full object-cover"
         src="/images/clients/bbw.svg"
-        alt="bb"
+        alt=""
         width={1440}
         height={204}
         unoptimized

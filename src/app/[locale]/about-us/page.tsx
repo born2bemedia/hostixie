@@ -82,7 +82,7 @@ export default async function CompanyOverview() {
           <Image
             className="absolute bottom-0 left-0 h-[204px] w-full object-cover"
             src="/images/company-overview/bbw.svg"
-            alt="bbw"
+            alt=""
             width={1440}
             height={100}
             unoptimized

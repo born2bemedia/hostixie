@@ -39,7 +39,7 @@ export const StartConversation = () => {
           <Image
             className="absolute -bottom-20 -left-20 max-[1280px]:hidden"
             src="/images/contact/world.svg"
-            alt="world"
+            alt=""
             width={587}
             height={587}
             unoptimized

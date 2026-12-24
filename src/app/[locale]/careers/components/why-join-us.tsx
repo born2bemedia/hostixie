@@ -110,7 +110,7 @@ export const WhyJoinUs = () => {
       <Image
         className="absolute bottom-0 left-0 h-[134px] w-full object-cover"
         src="/images/careers/bb.svg"
-        alt="world"
+        alt=""
         width={750}
         height={134}
         unoptimized

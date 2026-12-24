@@ -38,14 +38,14 @@ export default function Home() {
         <Image
           className="object-cover"
           src="/images/home/marketing-strategy.jpg"
-          alt=""
+          alt="Office workspace with people at their desks seen through a glass wall"
           fill
           unoptimized
         />
         <Image
           className="absolute bottom-0 left-0 h-[100px] w-full object-cover"
           src="/images/home/bottom-line.svg"
-          alt="footer-bottom-line"
+          alt=""
           width={1440}
           height={100}
           unoptimized
@@ -57,7 +57,7 @@ export default function Home() {
         <Image
           className="object-cover"
           src="/images/home/business-communications.jpg"
-          alt=""
+          alt="Man working on a laptop by an airplane window"
           fill
           unoptimized
         />
@@ -68,7 +68,7 @@ export default function Home() {
         <Image
           className="absolute right-0 bottom-0 h-[100px] w-full object-cover"
           src="/images/home/bottom-line-w.svg"
-          alt="footer-bottom-line"
+          alt=""
           width={1440}
           height={100}
           unoptimized

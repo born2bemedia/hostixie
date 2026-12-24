@@ -136,7 +136,7 @@ export const ClientReviews = () => {
       <Image
         className="absolute bottom-0 left-0 h-[134px] w-full object-cover"
         src="/images/clients/bb.svg"
-        alt="world"
+        alt=""
         width={750}
         height={134}
         unoptimized
@@ -190,20 +190,10 @@ const Card = ({
         </div>
         <section className="flex flex-col gap-2.5">
           <LabelValue label={t('client')} value={client} />
-          <div className="flex gap-2.5 max-md:flex-col">
-            <LabelValue label={t('project')} value={project} className="flex-1" />
-            <LabelValue label={t('services')} value={services} className="flex-1" />
-          </div>
-          <div className="flex gap-2.5 max-md:flex-col">
-            <LabelValue
-              label={t('projectType')}
-              value={projectType}
-              className="flex-1"
-            />
-            {role ? (
-              <LabelValue label={t('role')} value={role} className="flex-1" />
-            ) : null}
-          </div>
+          <LabelValue label={t('project')} value={project} />
+          <LabelValue label={t('services')} value={services} />
+          <LabelValue label={t('projectType')} value={projectType} />
+          {role ? <LabelValue label={t('role')} value={role} /> : null}
           {contribution ? (
             <LabelValue label={t('contribution')} value={contribution} />
           ) : null}
@@ -251,13 +241,11 @@ const Card = ({
 const LabelValue = ({
   label,
   value,
-  className,
 }: {
   label: string;
   value: string;
-  className?: string;
 }) => (
-  <section className={className}>
+  <section>
     <div className="flex flex-col gap-2">
       <Text size="base" color="black" weight={500} className="opacity-30">
         {label}

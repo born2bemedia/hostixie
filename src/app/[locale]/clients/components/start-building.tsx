@@ -20,7 +20,7 @@ export const StartBuilding = () => {
         <Image
           className="absolute -bottom-44 -left-40 max-md:-top-64 max-md:-left-20"
           src="/images/clients/world.svg"
-          alt="world"
+          alt=""
           width={705}
           height={705}
           unoptimized
